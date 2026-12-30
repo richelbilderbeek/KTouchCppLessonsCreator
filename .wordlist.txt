@@ -3,3 +3,8 @@ Codecov
 KTouch
 KTouchCppLessonsCreator
 Richèl
+CI
+GoatCounter
+Zensical
+ID
+GPL
