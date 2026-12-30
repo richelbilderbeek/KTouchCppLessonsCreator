@@ -83,8 +83,7 @@ std::string ribi::ktclc::helper::convert_to_escape(const char c) const noexcept
   std::string s;
   switch (c)
   {
-    case '<' : s+="\\<"  ; break;
-    //case '<' : s+="&lt;"  ; break;
+    case '<' : s+="&lt;"  ; break;
     case '>' : s+="&gt;"  ; break;
     case '&' : s+="&amp;" ; break;
     case '\'': s+="&apos;"; break;
@@ -169,37 +168,17 @@ int ribi::ktclc::helper::get_sum_length(
 
 std::string ribi::ktclc::helper::get_version() noexcept
 {
-  return "1.2";
+  return "1.3";
 }
 
 std::vector<std::string> ribi::ktclc::helper::get_version_history() noexcept
 {
   return {
-    "2015-02-18: version 1.0: collected function used in KTouchCppLessonsCreator 1.0 in this class"
-    "2015-10-31: version 1.1: added convert_to_escape"
-    "2015-10-31: version 1.2: added is_desired, calculate_score, enumerate, cap_at_sum_length, get_sum_length"
+    "2015-02-18: version 1.0: collected function used in KTouchCppLessonsCreator 1.0 in this class",
+    "2015-10-31: version 1.1: added convert_to_escape",
+    "2015-10-31: version 1.2: added is_desired, calculate_score, enumerate, cap_at_sum_length, get_sum_length",
+    "2026-12-30: version 1.3: removed has_forbidden, convert < to valid XML"
   };
-}
-
-bool ribi::ktclc::helper::has_forbidden(const std::string& s) const noexcept
-{
-  const std::set<char> forbidden = {
-    '<',
-    '>',
-    '&',
-    '"',
-    '\''
-  };
-
-  const auto iter = std::find_if(
-    std::begin(s),
-    std::end(s),
-    [forbidden](const char c)
-    {
-      return forbidden.count(c) == 1;
-    }
-  );
-  return iter != std::end(s);
 }
 
 //Is the character desired

@@ -26,12 +26,13 @@ std::vector<ribi::ktclc::lesson> ribi::ktclc::lessons::create_lessons(
     "0123456789-=", "`\\", //Numbers
     "{}", //Top
     "?:", //Home
-    "+_","()","!*","|^","#~","%@$" //Shift + Numbers
+    "<>", //Low
+    "\"'", //Home
+    "+_","()","!*","|^&","#~","%@$" //Shift + Numbers
   };
   #ifndef NDEBUG
   {
-    const std::string all_chars = "`1234567890-=qwertyuiop[]asdfghjkl;zxcvbnm,.~!@#$%^*()_+{}:?|\\/";
-    assert(!helper().has_forbidden(all_chars));
+    const std::string all_chars = "`1234567890-=qwertyuiop[]asdfghjkl;zxcvbnm,.~!@#$%^*()_+{}:?|\\/<>\"'&";
     const std::string all_chars_sorted = helper().sort(all_chars);
 
     std::string new_chars_str;
@@ -40,7 +41,6 @@ std::vector<ribi::ktclc::lesson> ribi::ktclc::lessons::create_lessons(
       std::end(new_chars),
       [&new_chars_str](const std::string& s) { new_chars_str+=s; }
     );
-    assert(!helper().has_forbidden(new_chars_str));
 
     const std::string new_chars_str_sorted
       = helper().sort(new_chars_str);
@@ -127,7 +127,7 @@ std::vector<ribi::ktclc::lesson> ribi::ktclc::lessons::create_lessons(
 
 std::string ribi::ktclc::lessons::get_version() noexcept
 {
-  return "2.1";
+  return "2.2";
 }
 
 std::vector<std::string> ribi::ktclc::lessons::get_version_history() noexcept
@@ -135,7 +135,8 @@ std::vector<std::string> ribi::ktclc::lessons::get_version_history() noexcept
   return {
     "2013-12-18: version 1.0: initial version",
     "2015-10-31: version 2.0: works with KTouch version 2.3.0, use C++ Core Guideline coding standards",
-    "2015-10-31: version 2.1: accept forward slash"
+    "2015-10-31: version 2.1: accept forward slash",
+    "2026-12-30: version 2.2: accept <, >, &, single and double quotes"
   };
 }
 

@@ -18,23 +18,12 @@ void ribi_ktclc_helper_test() noexcept
     assert( h.does_fit("a","ba"));
     assert( h.does_fit("b","ba"));
   }
-  //has_forbidden
-  {
-    assert(!h.has_forbidden("static_cast"));
-    assert(!h.has_forbidden("1 / 2"));
-    assert( h.has_forbidden("1 < 2"));
-    assert( h.has_forbidden("1 > 2"));
-    assert( h.has_forbidden("1 & 2"));
-    assert( h.has_forbidden("1 \" 2"));
-    assert( h.has_forbidden("1 \' 2"));
-  }
   //convert_to_escape
   {
     assert(h.convert_to_escape('a') == "a");
     assert(h.convert_to_escape('A') == "A");
     assert(h.convert_to_escape('!') == "!");
-    //assert(h.convert_to_escape('<') == "&lt;");
-    assert(h.convert_to_escape('<') == "\\<");
+    assert(h.convert_to_escape('<') == "&lt;");
     assert(h.convert_to_escape('>') == "&gt;");
     assert(h.convert_to_escape('&') == "&amp;");
     assert(h.convert_to_escape('\'') == "&apos;");
@@ -45,8 +34,7 @@ void ribi_ktclc_helper_test() noexcept
     assert(h.convert_to_escape("a") == "a");
     assert(h.convert_to_escape("A") == "A");
     assert(h.convert_to_escape("!") == "!");
-    assert(h.convert_to_escape("<") == "\\<");
-    //assert(h.convert_to_escape("<") == "&lt;");
+    assert(h.convert_to_escape("<") == "&lt;");
     assert(h.convert_to_escape(">") == "&gt;");
     assert(h.convert_to_escape("&") == "&amp;");
     assert(h.convert_to_escape("\'") == "&apos;");

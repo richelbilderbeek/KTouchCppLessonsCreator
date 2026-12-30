@@ -35,7 +35,6 @@ struct word_list
 
   private:
   //const std::vector<std::string> m_all;
-  //const std::vector<std::string> m_all_legal;
   const std::vector<std::string> m_all_legal_and_fitting;
   const std::vector<std::string> m_all_legal_and_fitting_and_new;
   const std::string m_chars_in_lesson;
@@ -43,9 +42,6 @@ struct word_list
 
   ///Create all the words I want to train
   static std::vector<std::string> create_all() noexcept;
-
-  ///Create all the words that can currently be handled ky KTouch
-  static std::vector<std::string> create_all_legal() noexcept;
 
   ///Create all the words that can currently be handled ky KTouch
   ///and contain the characters in this lesson

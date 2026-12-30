@@ -47,7 +47,7 @@ void test_versions()
 void test_helper()
 {
   const helper h;
-  check(h.convert_to_escape("<>&'\"a") == "\\<&gt;&amp;&apos;&quot;a", "Escape characters");
+  check(h.convert_to_escape("<>&'\"a") == "&lt;&gt;&amp;&apos;&quot;a", "Escape characters");
   check(h.enumerate("ab") == "a and b", "Enumerate two characters");
   check(h.enumerate("a") == "a", "Enumerate one character");
   check(!h.enumerate("abc").empty(), "Enumerate three characters");

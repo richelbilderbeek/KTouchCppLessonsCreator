@@ -156,7 +156,7 @@ ribi::Help ribi::ktclc::menu_dialog::GetHelp() const noexcept
 
 std::string ribi::ktclc::menu_dialog::get_version() noexcept
 {
-  return "2.4";
+  return "2.5";
 }
 
 std::vector<std::string> ribi::ktclc::menu_dialog::get_version_history() noexcept
@@ -166,7 +166,8 @@ std::vector<std::string> ribi::ktclc::menu_dialog::get_version_history() noexcep
     "2015-10-31: version 2.0: works with KTouch version 2.3.0, added menu dialog, use C++ Core Guideline coding standards",
     "2015-10-31: version 2.1: added menu",
     "2015-10-31: version 2.2: works in KTouch",
-    "2015-10-31: version 2.3: accept forward slash, improved quality of the lessons"
-    "2015-11-01: version 2.4: improved quality of the lessons"
+    "2015-10-31: version 2.3: accept forward slash, improved quality of the lessons",
+    "2015-11-01: version 2.4: improved quality of the lessons",
+    "2026-12-30: version 2.5: lessons for <, >, &, single and double quotes"
   };
 }

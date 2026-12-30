@@ -24,9 +24,6 @@ ribi::ktclc::lesson::lesson(
     m_title{title},
     m_uuid{helper().create_uuid()}
 {
-  assert(!helper().has_forbidden(m_uuid));
-  assert(!helper().has_forbidden(m_title));
-  assert(!helper().has_forbidden(m_new_chars));
 }
 
 std::string ribi::ktclc::lesson::create_line(
@@ -127,15 +124,11 @@ std::vector<std::string> ribi::ktclc::lesson::get_version_history() noexcept
 
 std::vector<std::string> ribi::ktclc::lesson::to_xml() const noexcept
 {
-  assert(!helper().has_forbidden(m_uuid));
-  assert(!helper().has_forbidden(m_title));
-  assert(!helper().has_forbidden(m_new_chars));
-
   std::vector<std::string> v;
   v.push_back("    <lesson>");
   v.push_back("      <id>" + m_uuid + "</id>");
-  v.push_back("      <title>" + m_title + "</title>");
-  v.push_back("      <newCharacters>" + m_new_chars + "</newCharacters>");
+  v.push_back("      <title>" + helper().convert_to_escape(m_title) + "</title>");
+  v.push_back("      <newCharacters>" + helper().convert_to_escape(m_new_chars) + "</newCharacters>");
   {
     //There must be no spaces in the text:
     //

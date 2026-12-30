@@ -11,7 +11,6 @@ ribi::ktclc::word_list::word_list(
   std::mt19937& rng_engine
 ) noexcept
   : //m_all{create_all()},
-    //m_all_legal{create_all_legal()},
     m_all_legal_and_fitting{create_all_legal_and_fitting(chars_in_lesson)},
     m_all_legal_and_fitting_and_new{create_all_legal_and_fitting_and_new(chars_in_lesson,new_characters)},
     m_chars_in_lesson{chars_in_lesson},
@@ -341,24 +340,11 @@ std::vector<std::string> ribi::ktclc::word_list::create_all() noexcept
   };
 }
 
-std::vector<std::string> ribi::ktclc::word_list::create_all_legal() noexcept
-{
-  const auto v = create_all();
-  std::vector<std::string> w;
-  std::copy_if(
-    std::begin(v),
-    std::end(v),
-    std::back_inserter(w),
-    [](const std::string& s) { return !helper().has_forbidden(s); }
-  );
-  return w;
-}
-
 std::vector<std::string> ribi::ktclc::word_list::create_all_legal_and_fitting(
   const std::string& chars_in_lesson
 ) noexcept
 {
-  const auto v = create_all_legal();
+  const auto v = create_all();
   std::vector<std::string> w;
   std::copy_if(
     std::begin(v),
