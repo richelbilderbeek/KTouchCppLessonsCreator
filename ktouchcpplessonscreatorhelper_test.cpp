@@ -46,6 +46,14 @@ void ribi_ktclc_helper_test() noexcept
     assert( h.is_desired('a' ,"ab"));
     assert(!h.is_desired('a' ,"bc"));
   }
+  //does_fit
+  {
+    assert( h.does_fit("a","ab"));
+    assert( h.does_fit("ba","ab"));
+    assert( h.does_fit("==","="));
+    assert( h.does_fit("aba","ab"));
+    assert(!h.does_fit("abc","ab"));
+  }
   //calculate_score
   {
     //calculate_score(s,desired)

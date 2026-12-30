@@ -1,204 +1,234 @@
 <?xml version="1.0"?>
 <course>
-  <id>{30c9e345-a7c2-4110-b253-1a78123cca63}</id>
+  <id>{a1690162-7bed-4b88-b0de-4e8299383cee}</id>
   <title>C++</title>
   <description>KTouch lessons file created by KTouchCppLessonsCreator (using seed 42), www.richelbilderbeek.nl/ToolKTouchCppLessonsCreator.htm</description>
   <keyboardLayout>us</keyboardLayout>
   <lessons>
     <lesson>
-      <id>{9b8e9517-bf10-4a4d-a122-e0495c46925f}</id>
+      <id>{38d12882-3dfd-4b8c-9eb0-35748dbe1963}</id>
       <title>Lesson 1: f, j, d, k, s, l, a, ;, g and h</title>
       <newCharacters>fjdksla;gh</newCharacters>
-      <text>fkgjh;lsad khaglfd;sj shdk;gjlaf fgkljh;sda ;fldkajghs shdk;gjlaf
-shdk;gjlaf khaglfd;sj ;fldkajghs asd;kfhjgl fkgjh;lsad kls;djgahf
-fgkljh;sda kls;djgahf shdk;gjlaf asd;kfhjgl fdlaghs;jk fkgjh;lsad
-asd;kfhjgl gjh;fksald ;fldkajghs fkgjh;lsad gjh;fksald hajksfdl;g
-gjh;fksald fkgjh;lsad khaglfd;sj kls;djgahf fdlaghs;jk shdk;gjlaf
-fgkljh;sda hajksfdl;g khaglfd;sj fdlaghs;jk kls;djgahf fgkljh;sda
-gjh;fksald kls;djgahf asd;kfhjgl kls;djgahf fkgjh;lsad fgkljh;sda
-gjh;fksald hajksfdl;g asd;kfhjgl ;fldkajghs fgkljh;sda hajksfdl;g
-kls;djgahf gjh;fksald ;fldkajghs hajksfdl;g fdlaghs;jk asd;kfhjgl
-asd;kfhjgl kls;djgahf gjh;fksald fkgjh;lsad hajksfdl;g fgkljh;sda</text>
+      <text>lgk;shfdaj hgkj;daslf kjg;lfsdha dlgkjfha;s sjakl;hfgd sglfkh;jad
+dlgkjfha;s sglfkh;jad fhadgjlk;s fhadgjlk;s hags;kdjfl kjg;lfsdha
+sglfkh;jad dlgkjfha;s hgkj;daslf fjadgsh;lk hags;kdjfl kjg;lfsdha
+kjg;lfsdha fhadgjlk;s hags;kdjfl dlgkjfha;s hgkj;daslf sglfkh;jad
+sjakl;hfgd kjg;lfsdha hags;kdjfl fjadgsh;lk ja;flhgdks lgk;shfdaj
+fhadgjlk;s dlgkjfha;s lgk;shfdaj lgk;shfdaj fjadgsh;lk hgkj;daslf
+sglfkh;jad kjg;lfsdha hags;kdjfl ja;flhgdks fjadgsh;lk sjakl;hfgd
+hgkj;daslf lgk;shfdaj sglfkh;jad fhadgjlk;s kjg;lfsdha hags;kdjfl
+kjg;lfsdha hags;kdjfl fjadgsh;lk fjadgsh;lk fhadgjlk;s sjakl;hfgd
+kjg;lfsdha dlgkjfha;s ja;flhgdks hgkj;daslf sglfkh;jad lgk;shfdaj</text>
     </lesson>
     <lesson>
-      <id>{c19b3488-8957-49ee-9e30-294d11b57adc}</id>
+      <id>{3b150117-ad80-4218-8de3-83c9a2202e5b}</id>
       <title>Lesson 2: c, n, v, m, b, ,, ., x, z and /</title>
       <newCharacters>cnvmb,.xz/</newCharacters>
-      <text>bm.cvzx/n, vncm/bzx,. xz,./bncmv asm ,zv.x/cbmn asm ,zc.x/nmvb
-/v.,xcmzbn zv,b/.mnxc ,/cxmznv.b asm asm ,zc.x/nmvb vxmcz/n,b.
-,zc.x/nmvb asm /v.,xcmzbn vncm/bzx,. ,/cxmznv.b vxmcz/n,b. asm
-zv,b/.mnxc vxmcz/n,b. asm ,zv.x/cbmn asm /,zxmcbvn. xz,./bncmv
-asm vxmcz/n,b. xz,./bncmv asm /,zxmcbvn. bm.cvzx/n, vncm/bzx,.
-asm /v.,xcmzbn xz,./bncmv vxmcz/n,b. zv,b/.mnxc vncm/bzx,. asm
-asm vxmcz/n,b. ,zc.x/nmvb asm zv,b/.mnxc xz,./bncmv ,/cxmznv.b
-,zv.x/cbmn bm.cvzx/n, asm ,/cxmznv.b ,zc.x/nmvb zv,b/.mnxc asm
-,zc.x/nmvb ,zv.x/cbmn asm asm ,/cxmznv.b vxmcz/n,b. vncm/bzx,.
-,zc.x/nmvb ,zv.x/cbmn asm ,/cxmznv.b asm /v.,xcmzbn xz,./bncmv</text>
+      <text>a.b v.z b.z x/,mbcn.zv v.z v.x v.z b.z and x,z asm // v.x a.b v,b x,z class
+v.x and x/,mbcn.zv x,z a.b v.x x,z class b.z v,b v,b v.z v.z // v.z // a.b
+// v,b class v.x b.z v.x bnv,m/.cxz x,z x,z // b.z v.z v.x a.b and v.z v.z
+xbzcm.nv/, v,b x,z class v,b v.z // and a.b v.x v.z v,b x,z // b.z b.z a.b
+v.z v,b b.z x,z a.b x,z v.x // v.x v.z asm v,b a.b b.z xbzcm.nv/, x,z and v.x
+v.z v.x // v.x .xmvnbc,z/ v.z b.z v.z b.z x,z // a.b v,b x,z a.b x,z v,b
+v,b v,b v.z // v.z v.x v.x class a.b x,z // ncv,m.zx/b a.b and b.z v.x b.z
+and v.x asm x,z // c,bnx/zv.m b.z a.b v.x v.z v,b v.z v.z v.x // b.z b.z a.b
+a.b asm v,b and v,b v.z b.z v.z a.b x,z x,z v,b x/,mbcn.zv v.x b.z v.x x,z //
+bnv,m/.cxz b.z x,z x,z b.z a.b v,b v,b v.z // class v.z v.x v,b v.x asm a.b</text>
     </lesson>
     <lesson>
-      <id>{0e2f2f68-04d0-4b05-90e4-79a1031765c5}</id>
+      <id>{fdd57212-39e5-4f3a-844f-63d51099b06e}</id>
       <title>Lesson 3: e, u, r, i, t, o, y, p, w, q, [ and ]</title>
       <newCharacters>euritoypwq[]</newCharacters>
-      <text>while io[]uypetwrq void export double if true friend short break; auto
-try long break while char wrqp]y[oetui double public throw private
-using auto void for this default float break throw p]wryq[tieou throw
-double sizeof .size virtual virtual typeid io[]uypetwrq true auto
-.empty typeid io[]uypetwrq friend try double try new while .empty
-wrqp]y[oetui short mutable float constexpr .empty sizeof export
-mutable typeid for private urtwpi]oq[ye enum default void friend try
-const virtual typeid auto uqip[oewy]rt throw mutable double private
-export .empty wryt[ipeuq]o private public int export public new throw
-.empty constexpr while char urtwpi]oq[ye .empty typeid private true</text>
+      <text>explicit goto w[i] i]twyor[peuq inline static override bitand
+compl switch operator bool return []qtuwoeryip override double
+void struct extern goto explicit extern static ]ioyrtwu[qpe public
+inline signed union return int concept virtual requires ]ioyrtwu[qpe
+switch while short w[eqporyitu] protected import unsigned operator
+delete[] true explicit template break; ]ioyrtwu[qpe continue
+delete override while alignof protected break typename iry]uqweot[p
+unsigned long unsigned template case typedef ][iqetrpoyuw protected
+import typedef default signed false w[eqporyitu] register decltype
+virtual return mutable while static struct concept iry]uqweot[p enum</text>
     </lesson>
     <lesson>
-      <id>{65a42157-d5b1-40b9-a2f8-d3750ca8edb2}</id>
+      <id>{9418829c-cec7-43f0-afe4-7787231179a3}</id>
       <title>Lesson 4: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, - and =</title>
       <newCharacters>0123456789-=</newCharacters>
-      <text>t[0] do break private w[0] t[0] this v[0] w[0] s[0] 360579=-4128 v[1]
-v[0] .size if mutable v[1] float long s[0] new t[0] w[0] 156472-0893=
-156472-0893= w[0] false float v[1] t[0] s[0] t[0] v[0] int for s[0]
-t[0] w[0] .empty signed v[1] using for w[0] 8-943051267= s[0] v[0] void
-mutable t[0] v[1] s[0] v[0] t[0] .at throw w[0] for v[1] 360579=-4128
-const sizeof v[0] w[0] w[0] 04=6392158-7 s[0] using t[0] s[0] v[1]
-try t[0] 47=860-19523 switch s[0] s[0] w[0] v[0] this v[1] typeid case
-v[0] sizeof v[1] w[0] .at virtual 8-943051267= t[0] false break s[0]
-v[0] t[0] s[0] w[0] if const v[0] 876=405-2319 private export v[1]
-break for long virtual w[0] s[0] t[0] v[0] switch 47=860-19523 v[1]</text>
+      <text>65536 0.5 a[4] operator-= -1096=543287 v[1] 128 i-1 16 operator== 0x7f
+operator-- i-1 418350=9726- 4096 0.5 i-1 i-=1; a==b operator== i==j
+i-1 x=42; 1024 -1096=543287 0.5 86400 32 64 operator-- a[3] 2.718
+86400 1025843-9=76 s[0] v[10] i-=1; operator== operator/= 128 x=42;
+256 x=42; 86400 2.718 0x7f 0.5 86400 i==j a==b 1025843-9=76 128
+86400 359=-6287410 a[4] a[9] 86400 operator-- 2.718 x=42; 1.0 2.718
+16 86400 1.0 operator-= 0b1010 65536 0.25 -1096=543287 1024 x=42; a==b
+2.718 n-1 a[5] 1024 128 a==b 0b1010 operator-- 4096 1e-9 =872-1960354
+a==b x=42; 256 t[0] 65536 3.14; 0b1010 i=0; n-1 2.718 w[0] 418350=9726-
+512 789=1423-605 1024 operator== n-1 256 86400 0.25 i-=1; x=42; 86400</text>
     </lesson>
     <lesson>
-      <id>{11ded808-1804-482f-b845-e16c4c2bb587}</id>
+      <id>{b0eb255e-8707-4224-846c-c4790a319a84}</id>
       <title>Lesson 5: ` and \</title>
       <newCharacters>`\</newCharacters>
-      <text>private constexpr v[1] \n default public `\`\``\\\` w[0] friend false
-mutable asm false try v[1] typeid auto export \```\\`\\` final true \n
-\n char sizeof .size \``\`\`\\` private final switch false auto break
-switch \n friend double default int export alignof \`\`\``\\` break do
-double mutable \``\`\`\\` break; enum \n using this friend try \n final
-auto char \`\`\\`\`` sizeof typeid \n false virtual short using this
-\n private break if sizeof for short int \```\\`\\` void alignof \n
-void .at `\``\\\``\ short new while virtual .empty using \n do default
-false long friend break; \n public t[0] switch final \`\``\\`\` true
-t[0] w[0] \n new break signed break; `\``\\\``\ \n sizeof mutable while</text>
+      <text>v,b \r not \\ compl `\\```\`\\ int[2] i=0; \\ \t \n inline [=] a[3] \0 \\
+\t bitand \\ \\ protected s[0] \r \n `\```\\\`\ .empty n-1 \0 .size 128
+a[6] // for union operator-- \n `\\```\`\\ \0 \\ typename \t \\ \r asm
+16 \0 else \r return \n default \\ break; ```\\\`\`\ \\ \t explicit
+v.x return \t == .at \r \`\`\`\``\ \0 \n n-1 i=0; \\ constinit \\ int true
+register virtual \\ bitor \\``\``\\` try \t requires 0b1010 \\ \r \n \0
+\0 \n \r \\``\``\\` \\ this while operator 86400 mutable \t continue; \\
+a.b \`\`\`\``\ \n \\ \r not typedef \t 16 operator/= w[0] \0 mutable \\
+`\```\\\`\ a.b \\ operator/= \n 16 b.z v.z class \0 \r \\ assert int[] \t
+xor \r `\\```\`\\ \\ default consteval \n class 64 \t \\ a[9] alignas \0</text>
     </lesson>
     <lesson>
-      <id>{0a74ee2b-0aee-4b57-b5bb-362382842ff7}</id>
+      <id>{4a3e01e1-f03a-4063-9862-6afba698affd}</id>
       <title>Lesson 6: { and }</title>
       <newCharacters>{}</newCharacters>
-      <text>{}{}{}{{}}}{ export {1} for throw {1} {0} switch case .at .size enum {0}
-{0} {0} public try {1} {1} {0} while char this {1} {}{{}{}}}{}{ enum long
-true float {1} {0} this constexpr break; v[1] {1} {0} }{{{}{}}{}}{ t[0]
-{}{{{{}}}}{} switch {0} using if {1} asm {0} {1} alignof .at mutable
-{0} v[0] t[0] }}}{{{}{{}{} double {1} w[0] short {1} switch v[1] {0}
-constexpr long double float .empty {0} }{{{{{}}}}}{ {0} {1} switch {1}
-{0} s[0] constexpr {1} switch break; {0} default case {1} {}{}{}{{}}}{
-try break double {0} int friend enum }{{{}{}}{}}{ {1} {1} {0} {1}
-{1} {0} {1} false t[0] public short double {}{{{{}}{}}} {0} long w[0]
-virtual {0} .size asm this {1} {0} char sizeof {1} {}{{{{}}{}}} {0}</text>
+      <text>}}{}{{{{}}{} x{0}; {0} {2} {1,2,3} {} {0,1} {} int{} int{} {0,1} {1}
+double{0.5} {1,2,3} {1} {} {0} double{0.5} }{}{{}}}{}{{ int{} {0,1}
+{2} }{}{{}{}{}{} {0} {1,2,3} {1,2,3} double{0.5} x{0}; {0,1} {0,1}
+{1} }{}{{}}}{}{{ {} {0,1} {0} x{0}; x{0}; int{} {1} {1,2,3} {2} {0}
+x{0}; double{0.5} x{0}; {0} {0,1} {} }{{{}{}{}}{} {0} {0,1} {1,2,3}
+int{} {0,1} double{0.5} {} }}{}{{{{}}{} {0} {0} {0,1} {1} {1,2,3}
+{0} {} int{} double{0.5} {1,2,3} {0} x{0}; {1} }{{{}{}{}}{} int{}
+{0,1} {1,2,3} int{} {0} double{0.5} {1} }{{{}{}{}}{} x{0}; {1} {} {2}
+{1} int{} {1,2,3} }}{{}}{}{{{} int{} x{0}; {1} {0,1} {0,1} {} {0}
+int{} {2} {0} double{0.5} {1,2,3} int{} {0} }{}{{}{}{}{} x{0};</text>
     </lesson>
     <lesson>
-      <id>{423ae734-0f60-4b78-aa6e-742611ed24b8}</id>
+      <id>{a69276ab-919a-42ca-ac59-647215f74046}</id>
       <title>Lesson 7: ? and :</title>
       <newCharacters>?:</newCharacters>
-      <text>??::?::??:?: float int private: public: {0} enum case: default:
-private: default: ?:?::??:::?? mutable private public: try case:
-??::?::??:?: public: case case: \n virtual for v[0] default: private:
-float default: constexpr case: public: private: ??:::?::??:?
-private: {1} using mutable public: false default: case: ?:?::??:::??
-export ??::?::??:?: case: true private: default: default: public:
-private: char case: sizeof :?:?::??:??: public: .empty default:
-constexpr :?:?::??:??: public: case: default: t[0] short private:
-t[0] case: private: switch friend default: v[0] ?:?:?:?::??: public:
-private: :?????::::?: default: case: break public: constexpr</text>
+      <text>std::minmax std::visit std::valarray std::remove :??:?:?:::??
+std::array ??:??::::??: std::vector boost::bimap std::accumulate
+std::mismatch std::multimap std::move std::copy ?:::??:?:??:
+std::set std::count std::deque n?1:0 std::deque ?:?:::?:???:
+std::max ??:??::::??: std::println std::jthread std::sort
+std::slist :??:?:?:::?? std::pair std::mismatch std::partition
+std::hash std::views::iota :::?::????:? std::views::filter
+std::includes i?j:k a?b:c std::accumulate :??:?:?:::??
+std::ranges::sort std::partition ???:?::::??: std::expected
+std::hash std::sort std::ranges::find std::remove ?:::??:?:??:</text>
     </lesson>
     <lesson>
-      <id>{40f14104-2ccf-41f7-af6e-10ab8b9e2519}</id>
-      <title>Lesson 8: + and _</title>
+      <id>{535f4a66-7167-4429-bfb6-be08988a478c}</id>
+      <title>Lesson 8: &lt; and &gt;</title>
+      <newCharacters>&lt;&gt;</newCharacters>
+      <text>std::queue&lt;int&gt; std::array&lt;double,6&gt; &gt;&lt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&lt;&gt;&gt;
+std::queue&lt;std::string&gt; &lt;&lt; a&gt;b i&lt;n; &gt;= &lt;&lt;&gt;&gt;&lt;&lt;&gt;&gt;&gt;&lt;&lt;&gt;
+std::vector&lt;std::vector&lt;double&gt;&gt; &lt;&lt;&gt;&lt;&lt;&lt;&gt;&gt;&gt;&lt;&gt;&gt;
+&lt;vector&gt; std::array&lt;std::array&lt;int,8&gt;,9&gt; &gt;&gt;&gt;&gt;&lt;&lt;&lt;&gt;&lt;&gt;&lt;&lt;
+std::vector&lt;std::vector&lt;std::string&gt;&gt; &lt;&lt;&gt;&gt;&lt;&lt;&lt;&gt;&lt;&gt;&gt;&gt;
+&lt;&gt;&lt;&lt;&lt;&gt;&lt;&gt;&gt;&lt;&gt;&gt; std::pair&lt;int,int&gt; std::optional&lt;int&gt;
+std::pair&lt;std::string,std::string&gt; &gt;&gt; &gt;&gt;&lt;&gt;&gt;&lt;&gt;&lt;&lt;&lt;&gt;&lt; a&lt;b
+&lt;&gt;&lt;&lt;&lt;&gt;&lt;&gt;&gt;&lt;&gt;&gt; std::optional&lt;int&gt;
+std::array&lt;std::string,7&gt; &gt;= &lt;&lt;&gt;&gt;&lt;&lt;&gt;&gt;&gt;&lt;&lt;&gt;
+&lt;&lt;&gt;&gt;&lt;&lt;&lt;&gt;&lt;&gt;&gt;&gt; std::map&lt;std::string,std::string&gt;</text>
+    </lesson>
+    <lesson>
+      <id>{8645734c-5362-41b7-9818-35bf640e987d}</id>
+      <title>Lesson 9: &quot; and &apos;</title>
+      <newCharacters>&quot;&apos;</newCharacters>
+      <text>&apos;0&apos; &quot;world&quot; &quot;\n&quot; &apos;\t&apos; &apos;\0&apos; &apos;\n&apos; &apos;\0&apos; &quot;a&quot; &quot;hello&quot; &quot;&quot;&apos;&quot;&apos;&apos;&quot;&quot;&quot;&apos;&apos;&apos; &apos;a&apos; &quot;a&quot;
+&apos;\t&apos; &quot;\n&quot; &quot;&quot; &quot;world&quot; &quot;a&quot; &apos;\n&apos; &apos;\0&apos; &quot;a&quot; &quot;hello&quot; &apos;0&apos; &apos;0&apos; &apos;x&apos; &apos;&apos;&quot;&apos;&quot;&quot;&quot;&apos;&quot;&quot;&apos;&apos;
+&quot;hello&quot; &quot;hello&quot; &apos;x&apos; &apos;\n&apos; &apos;\t&apos; &quot;&quot; &apos;&apos;&quot;&quot;&apos;&apos;&quot;&quot;&quot;&apos;&quot;&apos; &apos;0&apos; &apos;\n&apos; &apos;\0&apos; &quot;world&quot;
+&apos;\0&apos; &quot;hello&quot; &apos;\n&apos; &quot;a&quot; &quot;\n&quot; &apos;x&apos; &apos;a&apos; &apos;&quot;&apos;&apos;&quot;&quot;&quot;&apos;&apos;&quot;&quot;&apos; &apos;\t&apos; &lt;&lt;&quot;a&quot; &lt;&lt;&quot;a&quot;
+&quot;hello&quot; &quot;\n&quot; &apos;&apos;&quot;&apos;&quot;&apos;&quot;&apos;&quot;&quot;&apos;&quot; &apos;\0&apos; &apos;a&apos; &quot;world&quot; &apos;0&apos; &apos;\n&apos; &quot;a&quot; &quot;\n&quot; &apos;\t&apos; &quot;a&quot;
+&lt;&lt;&quot;a&quot; &apos;\t&apos; &apos;0&apos; &apos;&quot;&apos;&apos;&apos;&quot;&apos;&apos;&quot;&quot;&quot;&quot; &apos;x&apos; &apos;\0&apos; &apos;x&apos; &quot;a&quot; &quot;world&quot; &apos;\n&apos; &quot;&quot; &quot;&quot; &apos;\0&apos; &quot;a&quot;
+&lt;&lt;&quot;a&quot; &apos;\0&apos; &quot;a&quot; &apos;&quot;&apos;&quot;&apos;&quot;&quot;&quot;&apos;&quot;&apos;&apos; &apos;0&apos; &quot;\n&quot; &quot;&quot; &apos;\t&apos; &quot;hello&quot; &apos;x&apos; &quot;a&quot; &lt;&lt;&quot;a&quot; &quot;\n&quot;
+&quot;&quot; &apos;0&apos; &quot;&quot; &apos;a&apos; &quot;hello&quot; &quot;\n&quot; &apos;&quot;&quot;&apos;&quot;&apos;&apos;&apos;&quot;&quot;&apos;&quot; &quot;world&quot; &apos;\0&apos; &quot;a&quot; &apos;x&apos; &lt;&lt;&quot;a&quot; &apos;\t&apos;
+&quot;\n&quot; &lt;&lt;&quot;a&quot; &apos;&quot;&apos;&apos;&quot;&quot;&quot;&apos;&apos;&quot;&quot;&apos; &quot;&quot; &apos;\0&apos; &apos;0&apos; &apos;\n&apos; &apos;x&apos; &quot;a&quot; &quot;hello&quot; &apos;\0&apos; &quot;a&quot; &apos;\t&apos;
+&quot;hello&quot; &apos;a&apos; &apos;\0&apos; &quot;&quot; &apos;\t&apos; &apos;&quot;&apos;&apos;&quot;&quot;&quot;&apos;&apos;&quot;&quot;&apos; &quot;&quot; &lt;&lt;&quot;a&quot; &apos;\0&apos; &quot;world&quot; &apos;a&apos; &quot;hello&quot;</text>
+    </lesson>
+    <lesson>
+      <id>{21675729-9547-4f9f-a512-1cef03f3b50c}</id>
+      <title>Lesson 10: + and _</title>
       <newCharacters>+_</newCharacters>
-      <text>.at int wchar_t w[0] for char32_t .size char16_t +_++_+_+__+_ using
-char16_t +___+__++++_ default: asm wchar_t wchar_t sizeof char32_t
-char16_t final _+_+_+_+_+_+ {1} wchar_t while char32_t v[1] alignof
-char16_t +_++_+___++_ case: do v[1] char32_t wchar_t true char int
-new wchar_t char32_t sizeof +___+__++++_ char16_t virtual public if
-wchar_t char16_t false char16_t _+_+++___+_+ .empty char32_t asm
-char16_t ++__+++_+___ virtual v[1] if char32_t auto wchar_t long
-break _+_+++___+_+ final wchar_t new char16_t this char32_t default:
-char32_t wchar_t ___+_++_+++_ char16_t .size v[1] private: case: new
-v[1] final wchar_t for virtual char16_t false +___+__++++_ char32_t</text>
+      <text>std::any_of std::set_union std::replace_if +_+_++___+_+
+_+_+__++__++ std::replace_copy_if std::partial_sort_copy
+std::find_end +_+_++___+_+ std::hash_set std::is_heap ++b
+const_cast&lt;std::string&gt; _+_+_+_++_+_ co_return std::remove_if
+_+_+_+_++_+_ std::set_difference std::find_first_of
+std::make_unique __+++_++_+__ std::min_element i+1
+operator++ _+++___++_+_ std::unordered_map std::is_same_v
+std::pop_heap std::is_heap_until ___++++_++__
+std::source_location std::equal_range ___++++_++__
+std::make_shared std::lower_bound ___++++_++__ std::is_same_v</text>
     </lesson>
     <lesson>
-      <id>{b3b86cb4-0b47-4026-a95d-21eaa6f02bc4}</id>
-      <title>Lesson 9: ( and )</title>
+      <id>{c1fd0cbe-1a0f-4dee-bebf-a8d85514b78b}</id>
+      <title>Lesson 11: ( and )</title>
       <newCharacters>()</newCharacters>
-      <text>)()()(())(() .empty() v.empty() .size() .at(i) v.at(1) w.size()
-w.at(0) v.size() )()()(())(() s.at(0) w.empty() .empty() w.size()
-)()()(())(() v.at(1) w.size() v.size() .size() t.size() .at(i)
-s.empty() .empty() .size() w.size() )()((())()() w.empty() v.at(1)
-s.empty() w.at(0) .empty() .at(i) ())(()))((() w.size() .size()
-)()((())()() .empty() w.at(0) v.at(1) s.empty() w.size() t.size()
-w.empty() w.size() v.at(1) )(()()(())() .empty() t.size() v.at(0)
-)(()))))(((( s.at(0) s.empty() v.at(0) v.at(0) s.empty() t.size()
-s.at(0) s.empty() .empty() v.at(1) ())(()))((() w.at(0) v.empty()
-v.size() v.empty() v.at(1) (((()(())))) .at(i) .empty() w.empty()</text>
+      <text>s.empty() t.empty() ((()()))(()) main() [](){} v.at(1) v.at(0)
+std::sort(std::begin(v),std::end(v)) ())())())((( s.empty()
+s.size() )()()()))((( t.at(0) v.size() g(a,b) [i]() .at(i) v.at(1)
+()(()()())() f(x) v.push_back(1); .at(i) v.push_back(1); v.end()
+std::random_shuffle(std::begin(v),std::end(v)) ())())())(((
+()(()()())() std::random_shuffle(std::begin(v),std::end(v))
+)((((()))))( std::sort(std::begin(v),std::end(v))
+w.empty() v.empty() s.size() g(a,b) (()((())())) v.at(1)
+std::random_shuffle(std::begin(v),std::end(v)) )((()))(())(
+s.size() )((((()))))( g(a,b) t.at(0) v.size() v.at(1) .at(i)</text>
     </lesson>
     <lesson>
-      <id>{c70aedbb-42f9-4d01-9e46-729e40498287}</id>
-      <title>Lesson 10: ! and *</title>
+      <id>{1cf3dff8-8060-40ef-b73a-e41afe13200c}</id>
+      <title>Lesson 12: ! and *</title>
       <newCharacters>!*</newCharacters>
-      <text>switch a!=b *!*!!*!*!**! */ char32_t w.empty() i!=j /* */ .at(i) !=
-i!=j a!=b true /* false public w.empty() != v[0] *!*!!*!*!**! */
-break; double */ a!=b int switch friend /* *!*!!*!*!**! != i!=j true
-v[1] /* t.size() /* while a!=b !**!**!*!!*! != */ a!=b v[0] mutable i!=j
-virtual final export /* {0} i!=j */ .empty !!!***!**!!* try a!=b != */
-*/ new while double const !!**!***!!!* != i!=j /* t.size() a!=b w[0] do
-enum /* .empty i!=j */ this private a!=b != !****!!!!!** using public:
-!= private: alignof */ break; **!!**!!**!! i!=j /* .at(i) a!=b
-!= !**!**!*!!*! i!=j */ char32_t w.empty() /* a!=b != break virtual
-a!=b !****!!!!!** char s.empty() /* i!=j */ != w.size() s.at(0)</text>
+      <text>a*b i!=j x*=2; */ **!**!!!*!*!!* /**/ **p /* int* !v.empty() !b 2*x *p
+operator*= != i!=j int* /**/ **p */ char* *this 2*x a!=b !*!!!*!*!****!
+!b int* *!*!!!!*!***!* 2*x *this **p *p /* a!=b /**/ a*b /**/ i!=j **p
+a*b */ 2*x *this !b *!*!!!!*!***!* i!=j **p != *p /**/ operator*= /*
+!= int* /* */ operator*= *p *!*!!!!*!***!* /**/ char* !v.empty() /**/
+/**/ */ !b !v.empty() **p 2*x !*!!!*!*!****! int* operator*= *this
+*!*!!!!*!***!* *p /* x*=2; **p !b !v.empty() int* i!=j a!=b char* /**/
+!b *p x*=2; char* /**/ !**!!*!*!!*!** a!=b 2*x operator*= i!=j **p */
+*p *this **!*!**!**!!!! **p */ a!=b i!=j /**/ 2*x int* operator*= **p
+*!**!!**!!!**! /* x*=2; /**/ i!=j */ !v.empty() *p /**/ 2*x !=</text>
     </lesson>
     <lesson>
-      <id>{f5be6de6-3052-4292-ac8c-e1de7c6e33f0}</id>
-      <title>Lesson 11: | and ^</title>
-      <newCharacters>|^</newCharacters>
-      <text>while case: != */ alignof ^= ^|||^^^^||^| .empty() signed double
-^= const v.empty() ^^|^^||||^^| throw while w.size() mutable {0}
-typeid const try case default ^= this mutable |^|^^^|||^|^ .empty()
-t[0] constexpr |^^|^^|||^|^ true s.at(0) ^= sizeof using {0} false {1}
-auto private wchar_t int default: v.size() s[0] ^|||^^^^||^| .at ^= !=
-public: void asm t.size() w[0] final .size() ^^|^^||||^^| ^= .empty()
-double != try /* |^^|^^|||^|^ break; ^= */ switch wchar_t private:
-wchar_t v.empty() .empty ^= asm final .at public new auto |^||^||^^^|^
-\n break; typeid ^^|||||^^|^^ switch false .size() s.empty() ^=
-/* != |^|^^^||^|^| virtual ^= asm true public: this friend switch</text>
+      <id>{dee9c0a6-c615-4036-8d7c-2d5ea8a88da4}</id>
+      <title>Lesson 13: |, ^ and &amp;</title>
+      <newCharacters>|^&amp;</newCharacters>
+      <text>a||b &amp;&amp; a&amp;&amp;b &amp;&amp; a|b ^= a&amp;=b &amp;||&amp;^&amp;&amp;|^^|&amp;|^^ &amp;x [&amp;](){} a^b a&amp;b [&amp;] a||b
+a&amp;&amp;b a|=b |&amp;^^&amp;|||^&amp;^&amp;^|&amp; a&amp;=b a^=b &amp;&amp; a&amp;b [&amp;] || a|b const&amp; &amp;&amp; [&amp;](){}
+a^b ^= || [&amp;] || a&amp;&amp;b ||^|&amp;|^&amp;^^^&amp;&amp;|&amp; &amp;&amp; &amp;x a|=b a|b [&amp;](){} a&amp;&amp;b &amp;&amp; a||b
+a&amp;&amp;b &amp;x a&amp;=b a|b a^=b &amp;||&amp;^&amp;&amp;|^^|&amp;|^^ ^= [&amp;](){} a|=b a^b &amp;&amp; int&amp;&amp; int&amp;&amp;
+&amp;&amp; &amp;x &amp;|&amp;|^|^^&amp;|&amp;^|&amp;^ ^= [&amp;](){} a||b a&amp;=b a|b a^b const&amp; int&amp;&amp; int&amp;
+a&amp;&amp;b a|b a||b &amp;&amp; a&amp;=b a||b [&amp;] || a|=b a^b || a&amp;b &amp;&amp; &amp;||&amp;^&amp;&amp;|^^|&amp;|^^ &amp;x
+a||b a|b &amp;&amp; &amp;x int&amp;&amp; int&amp;&amp; a||b &amp;|&amp;|^|^^&amp;|&amp;^|&amp;^ || a&amp;=b &amp;&amp; a&amp;b ^= int&amp;
+|| a||b int&amp;&amp; [&amp;] a&amp;&amp;b const&amp; &amp;&amp; a|b a&amp;&amp;b a|=b &amp;x ^= |^|^&amp;^|^&amp;&amp;&amp;^|&amp;| a^=b
+^&amp;|||&amp;^|&amp;&amp;^^^&amp;| int&amp; a&amp;&amp;b const&amp; a|=b [&amp;] || a|b ^= a&amp;b a||b a^=b &amp;&amp; a||b
+const&amp; &amp;x |^|^&amp;^|^&amp;&amp;&amp;^|&amp;| [&amp;] a||b a&amp;&amp;b a|=b &amp;&amp; int&amp;&amp; int&amp; a^=b || ^=</text>
     </lesson>
     <lesson>
-      <id>{b7019671-52f7-4e0f-9aea-a6fcf56642e1}</id>
-      <title>Lesson 12: # and ~</title>
+      <id>{14656477-6dcd-4fc5-9e0c-2bb1dc4c1819}</id>
+      <title>Lesson 14: # and ~</title>
       <newCharacters>#~</newCharacters>
-      <text>#elif #include case char16_t void ~###~#~#~~##~~ export sizeof
-v.at(0) i!=j #elif #include a!=b #~~~#~#~#~~### w.at(0) private */
-##~###~~~~~#~# v[0] #include .at #elif short w.empty() final s.at(0)
-##~#~#~###~~~~ #include i!=j w.empty() short double /* #elif
-false public short #include ~#~#~~#~~#~### #elif sizeof i!=j
-default: .at \n if #include using #elif v.empty() #~#~##~#~~##~~
-private: t[0] #include private #elif #~#~##~#~~##~~ i!=j asm
-v[1] #elif .empty #include /* {0} public: .size ##~###~~~~~#~# signed
-#include final #include #elif char ~#~#~~#~~#~### .at(i) double
-#include default friend char #~#~##~#~~##~~ constexpr #elif ^= asm</text>
+      <text>#include #line ~b ~x ###~~#~##~~#~~ ~a #define #elif #error #endif
+~b #ifndef ~0 ~x #undef ~a ~widget() ~####~#~~~#~~# #pragma #ifdef
+~b #ifndef #undef #else ~x ~0 #line ~######~~~~~#~ #error #endif #elif
+#define #undef ###~#~~~~#~#~# ~widget() #else #elif ~0 #ifdef
+#line ~x #else #ifndef ~b ~0 #undef ##~~~#~#~~###~ #include ~person()
+###~~~##~~#~#~ ~0 ~widget() #ifdef ~b #line #endif #error #elif
+#endif #undef ~widget() ~x #define #else #ifdef ~0 ###~#~~~~#~#~#
+#error ~person() ~0 #pragma #include #ifdef ~x ~a ~####~#~~~#~~#
+~#~~~#~##~###~ #elif #else ~0 #ifndef #include ~person() #endif
+#elif ~x #ifdef ~####~#~~~#~~# #pragma ~person() ~b #undef ~a #line</text>
     </lesson>
     <lesson>
-      <id>{8073a092-54f7-40ad-bab6-d2a9229a3bd8}</id>
-      <title>Lesson 13: %, @ and $</title>
+      <id>{f82d2bfd-44aa-4a9b-8d40-7a0bd0c3ae0d}</id>
+      <title>Lesson 15: %, @ and $</title>
       <newCharacters>%@$</newCharacters>
-      <text>if char16_t v[0] */ %@@@$%@%$$@%%$$ enum private: v.size() friend
-void short t.size() for case: char final %$$%@@$$$%%%@@@ s[0] mutable
-break w.size() s.empty() sizeof v.at(1) %$$%@@$$$%%%@@@ false #elif
-@@%@$$%$@@$$%%% v.empty() long while s[0] alignof v.size() export
-s[0] switch sizeof s.at(0) */ char wchar_t char32_t $%$@$%%$@@$%@@%
-virtual while v[0] auto sizeof $%@@@%$@%$@$%%$ public: #elif this
-w[0] .at for @%$$%@%$%$@@$%@ v.at(0) long #elif != switch .empty
-while s[0] case: @@$$%$$@%@$%%%@ .at v.at(0) virtual constexpr
-@@%@$$%$@@$$%%% #include throw v.empty() sizeof i!=j w[0] short v[0]
-%@@@$%@%$$@%%$$ auto s.at(0) float typeid w[0] throw */ v.at(0) true</text>
+      <text>% i%2==0 i%=2; n%10 i%3==0 i=0; a%b i%2 3.14; %= @%%$$@$%$%%@@$@
+%= a%b $%@%%@@$%$@@$%$ i%2 i%2==0 signed i%3==0 i%=2; % n%10
+i%3==0 %%@%@$$$%@$@$%@ goto a%b % i%=2; i%2 %= i%2==0 n%10
+#ifdef i%=2; %= extern i%2 a*b %%@%@$$$%@$@$%@ i%2==0 % i%3==0 a%b n%10
+i%3==0 i%2 i%=2; @%$@%@@%%@$$$%$ a%b % n%10 %= i%2==0 std::tie
+i%2==0 %= % f(x) protected a%b n%10 i%=2; i%3==0 i%2 $%@%%@@$%$@@$%$
+n%10 i%3==0 i%2==0 a%b ~x i%=2; @$$$%@@$@@%%%%$ #pragma % %= i%2
+% i%2==0 a%b @@%%$%%@$@%@$$$ i%2 i%3==0 %= n%10 ~b i%=2; long
+i%3==0 i%2 i%2==0 n%10 a%b % i%=2; case %= $%@%%@@$%$@@$%$ int[2]
+i%2 n%10 i%2==0 i%3==0 i%=2; goto % a%b @%%$$@$%$%%@@$@ %=</text>
     </lesson>
   </lessons>
 </course>

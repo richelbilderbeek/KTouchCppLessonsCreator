@@ -114,17 +114,12 @@ std::string ribi::ktclc::helper::create_uuid() const noexcept
 
 bool ribi::ktclc::helper::does_fit(const std::string& s, const std::string all) const noexcept
 {
-  const std::string t = sort(s);
-  const std::string u = sort(all);
-  std::string overlap;
-  std::set_intersection(
-    std::begin(t),
-    std::end(t),
-    std::begin(u),
-    std::end(u),
-    std::back_inserter(overlap)
+  //A character may be used more than once, for example in '=='
+  return std::all_of(
+    std::begin(s),
+    std::end(s),
+    [this,&all](const char c) { return is_desired(c,all); }
   );
-  return overlap.size() == s.size();
 }
 
 std::string ribi::ktclc::helper::enumerate(const std::string& s) const noexcept
@@ -168,7 +163,7 @@ int ribi::ktclc::helper::get_sum_length(
 
 std::string ribi::ktclc::helper::get_version() noexcept
 {
-  return "1.3";
+  return "1.4";
 }
 
 std::vector<std::string> ribi::ktclc::helper::get_version_history() noexcept
@@ -177,7 +172,8 @@ std::vector<std::string> ribi::ktclc::helper::get_version_history() noexcept
     "2015-02-18: version 1.0: collected function used in KTouchCppLessonsCreator 1.0 in this class",
     "2015-10-31: version 1.1: added convert_to_escape",
     "2015-10-31: version 1.2: added is_desired, calculate_score, enumerate, cap_at_sum_length, get_sum_length",
-    "2026-12-30: version 1.3: removed has_forbidden, convert < to valid XML"
+    "2026-12-30: version 1.3: removed has_forbidden, convert < to valid XML",
+    "2026-12-30: version 1.4: does_fit accepts words that use a character more than once"
   };
 }
 
